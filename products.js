@@ -2,8 +2,8 @@
 const SHOP = {
  "name": "TRANYOO",
  "delivery": ["Бүкіл Қазақстан бойынша 5 000 ₸-ден — тегін жеткізу"],
- "phones": [],
- "whatsapp": "",
+ "phones": ["+7 747 507 03 04"],
+ "whatsapp": "77475070304",
  "instagram": ""
 };
 const CATEGORIES = [
@@ -4093,36 +4093,10 @@ const PRODUCTS = [
 ];
 const GIFTS = [
  {
-  "id": "G-M1",
-  "for": "men",
-  "name": "Ер адамдарға бокс",
-  "img": "images/n/boxm.jpg",
-  "price": "29 990 ₸",
-  "extra": "+ 5 000 ₸ сертификат + ашықхат",
-  "items": [
-   {
-    "name": "TWS құлаққап",
-    "img": "images/n/budspro.jpg"
-   },
-   {
-    "name": "Магнитті пауэрбанк T-F25, 10 000 mAh",
-    "img": "images/p/12.jpg"
-   },
-   {
-    "name": "Көлік ұстағышы T-Z18",
-    "img": "images/p/180.jpg"
-   },
-   {
-    "name": "Көлік зарядтағышы T-C21",
-    "img": "images/p/171.jpg"
-   }
-  ]
- },
- {
-  "id": "G-M2",
-  "for": "men",
-  "name": "Ер адамдарға мини-бокс",
-  "img": "images/n/boxm.jpg",
+  "id": "G-W2",
+  "for": "women",
+  "name": "Әйелдерге мини-бокс",
+  "img": "images/n/boxw.jpg",
   "price": "14 990 ₸",
   "extra": "+ 3 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4131,12 +4105,34 @@ const GIFTS = [
     "img": "images/n/budspro.jpg"
    },
    {
-    "name": "Көлік ұстағышы T-Z18",
-    "img": "images/p/180.jpg"
+    "name": "Үстел ұстағышы T-ZM4",
+    "img": "images/p/188.jpg"
    },
    {
-    "name": "Көлік зарядтағышы T-C21",
-    "img": "images/p/171.jpg"
+    "name": "Құлаққап қабы",
+    "img": "images/n/podbunny.jpg"
+   }
+  ]
+ },
+ {
+  "id": "G-W3",
+  "for": "women",
+  "name": "Әйелдерге стандарт бокс",
+  "img": "images/n/boxw.jpg",
+  "price": "21 990 ₸",
+  "extra": "+ ашықхат",
+  "items": [
+   {
+    "name": "TWS құлаққап",
+    "img": "images/n/budspro.jpg"
+   },
+   {
+    "name": "20W адаптер + Type-C – Lightning кабель",
+    "img": "images/p/30.jpg"
+   },
+   {
+    "name": "Құлаққап қабы",
+    "img": "images/n/podbunny.jpg"
    }
   ]
  },
@@ -4167,10 +4163,10 @@ const GIFTS = [
   ]
  },
  {
-  "id": "G-W2",
-  "for": "women",
-  "name": "Әйелдерге мини-бокс",
-  "img": "images/n/boxw.jpg",
+  "id": "G-M2",
+  "for": "men",
+  "name": "Ер адамдарға мини-бокс",
+  "img": "images/n/boxm.jpg",
   "price": "14 990 ₸",
   "extra": "+ 3 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4179,12 +4175,60 @@ const GIFTS = [
     "img": "images/n/budspro.jpg"
    },
    {
-    "name": "Үстел ұстағышы T-ZM4",
-    "img": "images/p/188.jpg"
+    "name": "Көлік ұстағышы T-Z18",
+    "img": "images/p/180.jpg"
    },
    {
-    "name": "Құлаққап қабы",
-    "img": "images/n/podbunny.jpg"
+    "name": "Көлік зарядтағышы T-C21",
+    "img": "images/p/171.jpg"
+   }
+  ]
+ },
+ {
+  "id": "G-M3",
+  "for": "men",
+  "name": "Ер адамдарға стандарт бокс",
+  "img": "images/n/boxm.jpg",
+  "price": "21 990 ₸",
+  "extra": "+ ашықхат",
+  "items": [
+   {
+    "name": "TWS құлаққап",
+    "img": "images/n/budspro.jpg"
+   },
+   {
+    "name": "20W адаптер + Type-C – Lightning кабель",
+    "img": "images/p/30.jpg"
+   },
+   {
+    "name": "Көлік ұстағышы T-Z18",
+    "img": "images/p/180.jpg"
+   }
+  ]
+ },
+ {
+  "id": "G-M1",
+  "for": "men",
+  "name": "Ер адамдарға бокс",
+  "img": "images/n/boxm.jpg",
+  "price": "29 990 ₸",
+  "extra": "+ 5 000 ₸ сертификат + ашықхат",
+  "items": [
+   {
+    "name": "TWS құлаққап",
+    "img": "images/n/budspro.jpg"
+   },
+   {
+    "name": "Магнитті пауэрбанк T-F25, 10 000 mAh",
+    "img": "images/p/12.jpg"
+   },
+   {
+    "name": "Көлік ұстағышы T-Z18",
+    "img": "images/p/180.jpg"
+   },
+   {
+    "name": "Көлік зарядтағышы T-C21",
+    "img": "images/p/171.jpg"
    }
   ]
  }
