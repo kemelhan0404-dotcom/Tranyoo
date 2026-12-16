@@ -1,7 +1,8 @@
 /* ТАУАРЛАР ОСЫ ФАЙЛДА. name — атауы, cat — бөлім, sub — түрі, hit: 1 — басты беттегі хит (6 дана). GIFTS — сыйлық бокстар. */
 const SHOP = {
  "name": "TRANYOO",
- "delivery": ["Қала ішінде 5 000 ₸-ден — тегін жеткізу", "Қазақстан бойынша 10 000 ₸-ден — тегін жеткізу"],
+ "delivery": ["Бүкіл Қазақстан бойынша 5 000 ₸-ден — тегін жеткізу"],
+ "phones": [],
  "whatsapp": "",
  "instagram": ""
 };
@@ -11,6 +12,7 @@ const CATEGORIES = [
   "name": "Құлаққаптар",
   "icon": "buds",
   "subs": [
+   "AirPods көшірмелері",
    "TWS",
    "Мойынға",
    "Спорт",
@@ -1237,7 +1239,7 @@ const PRODUCTS = [
  },
  {
   "cat": "audio",
-  "sub": "TWS",
+  "sub": "AirPods көшірмелері",
   "name": "AirPods 4 ANC көшірмесі",
   "img": "images/n/tw5.jpg",
   "feat": "Ашық тип, шу басу (ANC), Type-C қап",
@@ -1264,7 +1266,7 @@ const PRODUCTS = [
  },
  {
   "cat": "audio",
-  "sub": "TWS",
+  "sub": "AirPods көшірмелері",
   "name": "AirPods 3 көшірмесі",
   "img": "images/n/tw2.jpg",
   "feat": "Ашық тип, MagSafe сымсыз қап",
@@ -1291,7 +1293,7 @@ const PRODUCTS = [
  },
  {
   "cat": "audio",
-  "sub": "TWS",
+  "sub": "AirPods көшірмелері",
   "name": "AirPods Pro 1 көшірмесі",
   "img": "images/n/tw3.jpg",
   "feat": "Силикон құлақшалы, ANC, MagSafe қап",
@@ -1309,7 +1311,7 @@ const PRODUCTS = [
  },
  {
   "cat": "audio",
-  "sub": "TWS",
+  "sub": "AirPods көшірмелері",
   "name": "AirPods Pro 2 көшірмесі",
   "img": "images/n/tw4.jpg",
   "feat": "Силикон құлақшалы, шу басу (ANC)",
