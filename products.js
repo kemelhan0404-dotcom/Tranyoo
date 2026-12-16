@@ -1,6 +1,7 @@
 /* ТАУАРЛАР ОСЫ ФАЙЛДА. name — атауы, cat — бөлім, sub — түрі, hit: 1 — басты беттегі хит (6 дана). GIFTS — сыйлық бокстар. */
 const SHOP = {
  "name": "TRANYOO",
+ "delivery": ["Қала ішінде 5 000 ₸-ден — тегін жеткізу", "Қазақстан бойынша 10 000 ₸-ден — тегін жеткізу"],
  "whatsapp": "",
  "instagram": ""
 };
@@ -456,8 +457,7 @@ const PRODUCTS = [
     "img": "images/n/ring.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "cases",
@@ -555,8 +555,7 @@ const PRODUCTS = [
     "img": "images/n/glitter.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "cases",
@@ -838,8 +837,7 @@ const PRODUCTS = [
     "img": "images/n/shaver.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "tech",
@@ -1352,8 +1350,7 @@ const PRODUCTS = [
      "ақ"
     ]
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "power",
@@ -1772,8 +1769,7 @@ const PRODUCTS = [
     "img": "images/p/12.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "power",
@@ -3212,8 +3208,7 @@ const PRODUCTS = [
     "img": "images/n/watch.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "watch",
@@ -3272,6 +3267,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "AirPods 3",
   "name": "AirPods 3 көшірмесі — Стандарт",
@@ -3326,6 +3322,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "AirPods Pro 2",
   "name": "AirPods Pro 2 көшірмесі — ANC",
@@ -3886,6 +3883,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "Адаптер",
   "name": "Жылдам адаптер, Type-C",
@@ -3910,6 +3908,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "Адаптер",
   "name": "Адаптер + кабель Type-C – Lightning",
@@ -3973,6 +3972,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "Кабель",
   "name": "PD кабель Type-C – Lightning",
@@ -4013,6 +4013,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "Кабель",
   "name": "PD кабель Type-C – Type-C",

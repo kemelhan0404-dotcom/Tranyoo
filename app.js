@@ -140,4 +140,6 @@ $("#send").addEventListener("submit", e => {
   if (!window.open(u, "_blank")) location.href = u;
 });
 route(); drawList();
+// Жеткізу шарты
+if (SHOP.delivery) { $("#ship").innerHTML = SHOP.delivery.map(t => `<span>${esc(t)}</span>`).join(""); $("#shipHint").textContent = SHOP.delivery.join(" · "); }
 }
