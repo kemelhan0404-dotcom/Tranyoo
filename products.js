@@ -4096,7 +4096,7 @@ const GIFTS = [
   "id": "G-W2",
   "for": "women",
   "name": "Әйелдерге мини-бокс",
-  "img": "images/n/boxw.jpg",
+  "img": "images/b/box-w-1.jpg",
   "price": "14 990 ₸",
   "extra": "+ 3 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4118,7 +4118,7 @@ const GIFTS = [
   "id": "G-W3",
   "for": "women",
   "name": "Әйелдерге стандарт бокс",
-  "img": "images/n/boxw.jpg",
+  "img": "images/b/box-w-2.jpg",
   "price": "21 990 ₸",
   "extra": "+ ашықхат",
   "items": [
@@ -4139,8 +4139,8 @@ const GIFTS = [
  {
   "id": "G-W1",
   "for": "women",
-  "name": "Әйелдерге бокс",
-  "img": "images/n/boxw.jpg",
+  "name": "Әйелдерге премиум бокс",
+  "img": "images/b/box-w-3.jpg",
   "price": "34 990 ₸",
   "extra": "+ 5 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4166,7 +4166,7 @@ const GIFTS = [
   "id": "G-M2",
   "for": "men",
   "name": "Ер адамдарға мини-бокс",
-  "img": "images/n/boxm.jpg",
+  "img": "images/b/box-m-1.jpg",
   "price": "14 990 ₸",
   "extra": "+ 3 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4188,7 +4188,7 @@ const GIFTS = [
   "id": "G-M3",
   "for": "men",
   "name": "Ер адамдарға стандарт бокс",
-  "img": "images/n/boxm.jpg",
+  "img": "images/b/box-m-2.jpg",
   "price": "21 990 ₸",
   "extra": "+ ашықхат",
   "items": [
@@ -4209,8 +4209,8 @@ const GIFTS = [
  {
   "id": "G-M1",
   "for": "men",
-  "name": "Ер адамдарға бокс",
-  "img": "images/n/boxm.jpg",
+  "name": "Ер адамдарға премиум бокс",
+  "img": "images/b/box-m-3.jpg",
   "price": "29 990 ₸",
   "extra": "+ 5 000 ₸ сертификат + ашықхат",
   "items": [

@@ -122,3 +122,4 @@ button{-webkit-tap-highlight-color:transparent}.sub,.var,.stile{color:var(--ink)
 .ship{display:flex;justify-content:center;gap:8px 22px;flex-wrap:wrap;background:var(--lime,#d4f36a);color:#0e3b32;font-size:13px;font-weight:700;padding:7px 16px;text-align:center}
 .fcontact{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid rgba(255,255,255,.15)}.fcontact h3{margin:0 0 8px;font-size:20px}.phones{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:18px;font-weight:700}.phones a{color:#fff;text-decoration:none}.fship{margin:8px 0 0;color:var(--lime);font-size:13px;font-weight:600}.wabtn{background:#25d366!important;color:#fff!important}
 .wa[hidden],.wabtn[hidden]{display:none}
+.gmain[src*="images/b/"]{aspect-ratio:4/5!important;object-fit:contain!important;height:auto!important;background:#0e3b32}
