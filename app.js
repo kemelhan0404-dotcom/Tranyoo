@@ -140,4 +140,9 @@ $("#send").addEventListener("submit", e => {
   if (!window.open(u, "_blank")) location.href = u;
 });
 route(); drawList();
+// Жеткізу шарты
+if (SHOP.delivery) { $("#ship").innerHTML = SHOP.delivery.map(t => `<span>${esc(t)}</span>`).join(""); $("#shipHint").textContent = SHOP.delivery.join(" · "); $("#fship").textContent = SHOP.delivery.join(" · "); }
+// Төменгі байланыс
+$("#phones").innerHTML = (SHOP.phones || []).length ? SHOP.phones.map(n => `<a href="tel:${esc(n.replace(/[^+\d]/g, ""))}">${esc(n)}</a>`).join("") : "<span>Нөмір жақында қосылады</span>";
+if (wa) $("#waFoot").href = wa; else $("#waFoot").hidden = true;
 }

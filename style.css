@@ -118,3 +118,7 @@ button{-webkit-tap-highlight-color:transparent}.sub,.var,.stile{color:var(--ink)
 .vnote{margin:-6px 0 18px;padding:10px 14px;background:#fff4d6;border-radius:12px;font-size:14px;font-weight:600;color:#6b4e00}
 .card .ph.full{background:#e6e6e6}.card .ph.full img{object-fit:contain}
 .sexp{grid-column:1/-1;margin:2px 0 10px;padding:14px;background:#eef6e0;border-radius:18px}.stile{scroll-margin-top:130px}
+
+.ship{display:flex;justify-content:center;gap:8px 22px;flex-wrap:wrap;background:var(--lime,#d4f36a);color:#0e3b32;font-size:13px;font-weight:700;padding:7px 16px;text-align:center}
+.fcontact{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;padding-bottom:22px;margin-bottom:22px;border-bottom:1px solid rgba(255,255,255,.15)}.fcontact h3{margin:0 0 8px;font-size:20px}.phones{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:18px;font-weight:700}.phones a{color:#fff;text-decoration:none}.fship{margin:8px 0 0;color:var(--lime);font-size:13px;font-weight:600}.wabtn{background:#25d366!important;color:#fff!important}
+.wa[hidden],.wabtn[hidden]{display:none}

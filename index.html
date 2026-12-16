@@ -17,23 +17,24 @@
     <label class="search"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><input id="q" type="search" placeholder="Іздеу" autocomplete="off"></label>
     <button class="listbtn" id="listOpen" aria-label="Таңдалғандар"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 7h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8L5 7Z"/><path d="M9 7V6a3 3 0 0 1 6 0v1"/></svg><span id="listCount">0</span></button>
   </div>
+  <div class="ship" id="ship"></div>
   <nav class="cats" aria-label="Бөлімдер"><div class="wrap scroll" id="cats"></div></nav>
 </header>
 
 <div id="home">
   <section class="hero hero2"><div class="wrap">
     <div class="heroimg"><img src="images/n/hero.jpg" alt=""><div class="herotx"><h1>Телефоныңызға керектің бәрі</h1>
-    <div class="cta"><a class="btn lime" href="#audio">Құлаққаптар</a><a class="btn ghost" href="#gifts">Сыйлық бокстар</a></div></div></div>
+    <div class="cta"><a class="btn lime" href="#gifts">Сыйлық бокстар</a><a class="btn ghost" href="#iphone">iPhone-ға</a></div></div></div>
     <div class="quick">
-      <a class="qt" href="#audio"><img src="images/n/tw6.jpg" alt=""><b>Құлаққаптар</b></a>
       <a class="qt" href="#gifts"><img src="images/n/boxw.jpg" alt=""><b>Сыйлық бокстар</b></a>
-      <a class="qt" href="#car"><img src="images/p/178.jpg" alt=""><b>Көлікке</b></a>
-    </div>
+      <a class="qt" href="#iphone"><img src="images/n/tw6.jpg" alt=""><b>AirPods көшірмелері</b></a>
+      <a class="qt" href="#chargers"><img src="images/p/30.jpg" alt=""><b>Адаптер + кабель</b></a>
+          </div>
   </div></section>
+  <section class="giftsec" id="giftHome"><div class="wrap blk"><div class="shead"><h2>Сыйлық бокстар</h2><a class="more" href="#gifts">Барлығы →</a></div><div class="gtabs" id="gtabs"></div><div class="gboxes" id="gboxes"></div></div></section>
   <section class="wrap blk"><h2>Бөлімдер</h2><div class="tiles" id="tiles"></div></section>
   <section class="wrap blk"><div class="shead"><h2>Хит тауарлар</h2></div><div class="grid" id="hits"></div></section>
   
-  <section class="giftsec" id="giftHome"><div class="wrap blk"><div class="shead"><h2>Сыйлық бокстар</h2><a class="more" href="#gifts">Барлығы →</a></div><div class="gtabs" id="gtabs"></div><div class="gboxes" id="gboxes"></div></div></section>
   <section class="wrap blk carblk"><a class="carpromo" href="#car"><div><h2>Көлікке</h2><span class="btn lime">Барлығын көру</span></div><div class="carimgs" id="carImgs"></div></a></section>
 </div>
 
@@ -48,7 +49,7 @@
 
 <main id="giftPage" hidden><div class="wrap"><h2 class="gptitle">Сыйлық бокстар</h2><div id="gpAll"></div></div></main>
 
-<footer class="foot"><div class="wrap fgrid"><b>TRANYOO</b><div id="contacts"></div></div></footer>
+<footer class="foot"><div class="wrap fcontact"><div><h3>Байланыс</h3><div class="phones" id="phones"></div><p class="fship" id="fship"></p></div><a class="btn lime wabtn" id="waFoot" href="#" target="_blank" rel="noopener">WhatsApp-қа жазу</a></div><div class="wrap fgrid"><b>TRANYOO</b><div id="contacts"></div></div></footer>
 
 <aside class="drawer" id="drawer" aria-hidden="true">
   <div class="shade" id="shade"></div>
@@ -60,6 +61,7 @@
       <label>Телефон<input id="fPhone" type="tel" autocomplete="tel" placeholder="+7 7__ ___ __ __"></label>
       <button class="btn lime wide" type="submit">WhatsApp-қа жіберу</button>
       <p class="hint" id="hint"></p>
+      <p class="hint" id="shipHint"></p>
     </form>
   </div>
 </aside>

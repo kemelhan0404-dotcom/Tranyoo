@@ -1,7 +1,9 @@
 /* ТАУАРЛАР ОСЫ ФАЙЛДА. name — атауы, cat — бөлім, sub — түрі, hit: 1 — басты беттегі хит (6 дана). GIFTS — сыйлық бокстар. */
 const SHOP = {
  "name": "TRANYOO",
- "whatsapp": "",
+ "delivery": ["Бүкіл Қазақстан бойынша 5 000 ₸-ден — тегін жеткізу"],
+ "phones": ["+7 747 507 03 04"],
+ "whatsapp": "77475070304",
  "instagram": ""
 };
 const CATEGORIES = [
@@ -10,6 +12,7 @@ const CATEGORIES = [
   "name": "Құлаққаптар",
   "icon": "buds",
   "subs": [
+   "AirPods көшірмелері",
    "TWS",
    "Мойынға",
    "Спорт",
@@ -456,8 +459,7 @@ const PRODUCTS = [
     "img": "images/n/ring.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "cases",
@@ -555,8 +557,7 @@ const PRODUCTS = [
     "img": "images/n/glitter.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "cases",
@@ -838,8 +839,7 @@ const PRODUCTS = [
     "img": "images/n/shaver.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "tech",
@@ -1239,7 +1239,7 @@ const PRODUCTS = [
  },
  {
   "cat": "audio",
-  "sub": "TWS",
+  "sub": "AirPods көшірмелері",
   "name": "AirPods 4 ANC көшірмесі",
   "img": "images/n/tw5.jpg",
   "feat": "Ашық тип, шу басу (ANC), Type-C қап",
@@ -1266,7 +1266,7 @@ const PRODUCTS = [
  },
  {
   "cat": "audio",
-  "sub": "TWS",
+  "sub": "AirPods көшірмелері",
   "name": "AirPods 3 көшірмесі",
   "img": "images/n/tw2.jpg",
   "feat": "Ашық тип, MagSafe сымсыз қап",
@@ -1293,7 +1293,7 @@ const PRODUCTS = [
  },
  {
   "cat": "audio",
-  "sub": "TWS",
+  "sub": "AirPods көшірмелері",
   "name": "AirPods Pro 1 көшірмесі",
   "img": "images/n/tw3.jpg",
   "feat": "Силикон құлақшалы, ANC, MagSafe қап",
@@ -1311,7 +1311,7 @@ const PRODUCTS = [
  },
  {
   "cat": "audio",
-  "sub": "TWS",
+  "sub": "AirPods көшірмелері",
   "name": "AirPods Pro 2 көшірмесі",
   "img": "images/n/tw4.jpg",
   "feat": "Силикон құлақшалы, шу басу (ANC)",
@@ -1352,8 +1352,7 @@ const PRODUCTS = [
      "ақ"
     ]
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "power",
@@ -1772,8 +1771,7 @@ const PRODUCTS = [
     "img": "images/p/12.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "power",
@@ -3212,8 +3210,7 @@ const PRODUCTS = [
     "img": "images/n/watch.jpg",
     "col": []
    }
-  ],
-  "hit": 1
+  ]
  },
  {
   "cat": "watch",
@@ -3272,6 +3269,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "AirPods 3",
   "name": "AirPods 3 көшірмесі — Стандарт",
@@ -3326,6 +3324,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "AirPods Pro 2",
   "name": "AirPods Pro 2 көшірмесі — ANC",
@@ -3886,6 +3885,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "Адаптер",
   "name": "Жылдам адаптер, Type-C",
@@ -3910,6 +3910,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "Адаптер",
   "name": "Адаптер + кабель Type-C – Lightning",
@@ -3973,6 +3974,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "Кабель",
   "name": "PD кабель Type-C – Lightning",
@@ -4013,6 +4015,7 @@ const PRODUCTS = [
   ]
  },
  {
+  "hit": 1,
   "cat": "iphone",
   "sub": "Кабель",
   "name": "PD кабель Type-C – Type-C",
@@ -4090,36 +4093,10 @@ const PRODUCTS = [
 ];
 const GIFTS = [
  {
-  "id": "G-M1",
-  "for": "men",
-  "name": "Ер адамдарға бокс",
-  "img": "images/n/boxm.jpg",
-  "price": "29 990 ₸",
-  "extra": "+ 5 000 ₸ сертификат + ашықхат",
-  "items": [
-   {
-    "name": "TWS құлаққап",
-    "img": "images/n/budspro.jpg"
-   },
-   {
-    "name": "Магнитті пауэрбанк T-F25, 10 000 mAh",
-    "img": "images/p/12.jpg"
-   },
-   {
-    "name": "Көлік ұстағышы T-Z18",
-    "img": "images/p/180.jpg"
-   },
-   {
-    "name": "Көлік зарядтағышы T-C21",
-    "img": "images/p/171.jpg"
-   }
-  ]
- },
- {
-  "id": "G-M2",
-  "for": "men",
-  "name": "Ер адамдарға мини-бокс",
-  "img": "images/n/boxm.jpg",
+  "id": "G-W2",
+  "for": "women",
+  "name": "Әйелдерге мини-бокс",
+  "img": "images/n/boxw.jpg",
   "price": "14 990 ₸",
   "extra": "+ 3 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4128,12 +4105,34 @@ const GIFTS = [
     "img": "images/n/budspro.jpg"
    },
    {
-    "name": "Көлік ұстағышы T-Z18",
-    "img": "images/p/180.jpg"
+    "name": "Үстел ұстағышы T-ZM4",
+    "img": "images/p/188.jpg"
    },
    {
-    "name": "Көлік зарядтағышы T-C21",
-    "img": "images/p/171.jpg"
+    "name": "Құлаққап қабы",
+    "img": "images/n/podbunny.jpg"
+   }
+  ]
+ },
+ {
+  "id": "G-W3",
+  "for": "women",
+  "name": "Әйелдерге стандарт бокс",
+  "img": "images/n/boxw.jpg",
+  "price": "21 990 ₸",
+  "extra": "+ ашықхат",
+  "items": [
+   {
+    "name": "TWS құлаққап",
+    "img": "images/n/budspro.jpg"
+   },
+   {
+    "name": "20W адаптер + Type-C – Lightning кабель",
+    "img": "images/p/30.jpg"
+   },
+   {
+    "name": "Құлаққап қабы",
+    "img": "images/n/podbunny.jpg"
    }
   ]
  },
@@ -4164,10 +4163,10 @@ const GIFTS = [
   ]
  },
  {
-  "id": "G-W2",
-  "for": "women",
-  "name": "Әйелдерге мини-бокс",
-  "img": "images/n/boxw.jpg",
+  "id": "G-M2",
+  "for": "men",
+  "name": "Ер адамдарға мини-бокс",
+  "img": "images/n/boxm.jpg",
   "price": "14 990 ₸",
   "extra": "+ 3 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4176,12 +4175,60 @@ const GIFTS = [
     "img": "images/n/budspro.jpg"
    },
    {
-    "name": "Үстел ұстағышы T-ZM4",
-    "img": "images/p/188.jpg"
+    "name": "Көлік ұстағышы T-Z18",
+    "img": "images/p/180.jpg"
    },
    {
-    "name": "Құлаққап қабы",
-    "img": "images/n/podbunny.jpg"
+    "name": "Көлік зарядтағышы T-C21",
+    "img": "images/p/171.jpg"
+   }
+  ]
+ },
+ {
+  "id": "G-M3",
+  "for": "men",
+  "name": "Ер адамдарға стандарт бокс",
+  "img": "images/n/boxm.jpg",
+  "price": "21 990 ₸",
+  "extra": "+ ашықхат",
+  "items": [
+   {
+    "name": "TWS құлаққап",
+    "img": "images/n/budspro.jpg"
+   },
+   {
+    "name": "20W адаптер + Type-C – Lightning кабель",
+    "img": "images/p/30.jpg"
+   },
+   {
+    "name": "Көлік ұстағышы T-Z18",
+    "img": "images/p/180.jpg"
+   }
+  ]
+ },
+ {
+  "id": "G-M1",
+  "for": "men",
+  "name": "Ер адамдарға бокс",
+  "img": "images/n/boxm.jpg",
+  "price": "29 990 ₸",
+  "extra": "+ 5 000 ₸ сертификат + ашықхат",
+  "items": [
+   {
+    "name": "TWS құлаққап",
+    "img": "images/n/budspro.jpg"
+   },
+   {
+    "name": "Магнитті пауэрбанк T-F25, 10 000 mAh",
+    "img": "images/p/12.jpg"
+   },
+   {
+    "name": "Көлік ұстағышы T-Z18",
+    "img": "images/p/180.jpg"
+   },
+   {
+    "name": "Көлік зарядтағышы T-C21",
+    "img": "images/p/171.jpg"
    }
   ]
  }
