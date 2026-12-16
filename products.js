@@ -1,8 +1,12 @@
 /* ТАУАРЛАР ОСЫ ФАЙЛДА. name — атауы, cat — бөлім, sub — түрі, hit: 1 — басты беттегі хит (6 дана). GIFTS — сыйлық бокстар. */
 const SHOP = {
  "name": "TRANYOO",
- "delivery": ["Бүкіл Қазақстан бойынша 5 000 ₸-ден — тегін жеткізу"],
- "phones": ["+7 747 507 03 04"],
+ "delivery": [
+  "Бүкіл Қазақстан бойынша 5 000 ₸-ден — тегін жеткізу"
+ ],
+ "phones": [
+  "+7 747 507 03 04"
+ ],
  "whatsapp": "77475070304",
  "instagram": ""
 };
@@ -3823,31 +3827,61 @@ const PRODUCTS = [
  {
   "cat": "iphone",
   "sub": "Қап",
-  "name": "AirPods қабы «Шошқа»",
-  "img": "images/n/podpig.jpg",
+  "name": "Тоқыма (woven) қап",
+  "img": "images/n/woven.jpg",
   "v": [
    {
-    "m": "AirPods 3",
+    "m": "iPhone 17 Pro Max",
     "t": "",
-    "img": "images/n/podpig.jpg",
+    "img": "images/n/woven.jpg",
     "col": []
    },
    {
-    "m": "AirPods 4",
+    "m": "iPhone 17 Pro",
     "t": "",
-    "img": "images/n/podpig.jpg",
+    "img": "images/n/woven.jpg",
     "col": []
    },
    {
-    "m": "AirPods Pro",
+    "m": "iPhone 17",
     "t": "",
-    "img": "images/n/podpig.jpg",
+    "img": "images/n/woven.jpg",
     "col": []
    },
    {
-    "m": "AirPods Pro 2",
+    "m": "iPhone 16 Pro Max",
     "t": "",
-    "img": "images/n/podpig.jpg",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 16 Pro",
+    "t": "",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 16",
+    "t": "",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15 Pro Max",
+    "t": "",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15 Pro",
+    "t": "",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15",
+    "t": "",
+    "img": "images/n/woven.jpg",
     "col": []
    }
   ]
@@ -3855,31 +3889,79 @@ const PRODUCTS = [
  {
   "cat": "iphone",
   "sub": "Қап",
-  "name": "AirPods қабы «Қоян»",
-  "img": "images/n/podbunny.jpg",
+  "name": "Гүлді қап",
+  "img": "images/n/floral.jpg",
   "v": [
    {
-    "m": "AirPods 3",
+    "m": "iPhone 17 Pro Max",
     "t": "",
-    "img": "images/n/podbunny.jpg",
+    "img": "images/n/floral.jpg",
     "col": []
    },
    {
-    "m": "AirPods 4",
+    "m": "iPhone 17 Pro",
     "t": "",
-    "img": "images/n/podbunny.jpg",
+    "img": "images/n/floral.jpg",
     "col": []
    },
    {
-    "m": "AirPods Pro",
+    "m": "iPhone 17",
     "t": "",
-    "img": "images/n/podbunny.jpg",
+    "img": "images/n/floral.jpg",
     "col": []
    },
    {
-    "m": "AirPods Pro 2",
+    "m": "iPhone 16 Pro Max",
     "t": "",
-    "img": "images/n/podbunny.jpg",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 16 Pro",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 16",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15 Pro Max",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15 Pro",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 14 Pro Max",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 14 Pro",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 13 / 14",
+    "t": "",
+    "img": "images/n/floral.jpg",
     "col": []
    }
   ]
