@@ -4109,8 +4109,8 @@ const GIFTS = [
     "img": "images/p/188.jpg"
    },
    {
-    "name": "Құлаққап қабы",
-    "img": "images/n/podbunny.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/floral.jpg"
    }
   ]
  },
@@ -4131,8 +4131,8 @@ const GIFTS = [
     "img": "images/p/30.jpg"
    },
    {
-    "name": "Құлаққап қабы",
-    "img": "images/n/podbunny.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/clear.jpg"
    }
   ]
  },
@@ -4157,8 +4157,8 @@ const GIFTS = [
     "img": "images/n/chg.jpg"
    },
    {
-    "name": "Үстел ұстағышы T-ZM4",
-    "img": "images/p/188.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/glitter.jpg"
    }
   ]
  },
@@ -4179,8 +4179,8 @@ const GIFTS = [
     "img": "images/p/180.jpg"
    },
    {
-    "name": "Көлік зарядтағышы T-C21",
-    "img": "images/p/171.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/carbon.jpg"
    }
   ]
  },
@@ -4201,8 +4201,8 @@ const GIFTS = [
     "img": "images/p/30.jpg"
    },
    {
-    "name": "Көлік ұстағышы T-Z18",
-    "img": "images/p/180.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/carbon.jpg"
    }
   ]
  },
@@ -4227,8 +4227,8 @@ const GIFTS = [
     "img": "images/p/180.jpg"
    },
    {
-    "name": "Көлік зарядтағышы T-C21",
-    "img": "images/p/171.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/carbon.jpg"
    }
   ]
  }
