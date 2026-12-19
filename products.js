@@ -1,8 +1,12 @@
 /* ТАУАРЛАР ОСЫ ФАЙЛДА. name — атауы, cat — бөлім, sub — түрі, hit: 1 — басты беттегі хит (6 дана). GIFTS — сыйлық бокстар. */
 const SHOP = {
  "name": "TRANYOO",
- "delivery": ["Бүкіл Қазақстан бойынша 5 000 ₸-ден — тегін жеткізу"],
- "phones": ["+7 747 507 03 04"],
+ "delivery": [
+  "Бүкіл Қазақстан бойынша 5 000 ₸-ден — тегін жеткізу"
+ ],
+ "phones": [
+  "+7 747 507 03 04"
+ ],
  "whatsapp": "77475070304",
  "instagram": ""
 };
@@ -3823,31 +3827,61 @@ const PRODUCTS = [
  {
   "cat": "iphone",
   "sub": "Қап",
-  "name": "AirPods қабы «Шошқа»",
-  "img": "images/n/podpig.jpg",
+  "name": "Тоқыма (woven) қап",
+  "img": "images/n/woven.jpg",
   "v": [
    {
-    "m": "AirPods 3",
+    "m": "iPhone 17 Pro Max",
     "t": "",
-    "img": "images/n/podpig.jpg",
+    "img": "images/n/woven.jpg",
     "col": []
    },
    {
-    "m": "AirPods 4",
+    "m": "iPhone 17 Pro",
     "t": "",
-    "img": "images/n/podpig.jpg",
+    "img": "images/n/woven.jpg",
     "col": []
    },
    {
-    "m": "AirPods Pro",
+    "m": "iPhone 17",
     "t": "",
-    "img": "images/n/podpig.jpg",
+    "img": "images/n/woven.jpg",
     "col": []
    },
    {
-    "m": "AirPods Pro 2",
+    "m": "iPhone 16 Pro Max",
     "t": "",
-    "img": "images/n/podpig.jpg",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 16 Pro",
+    "t": "",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 16",
+    "t": "",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15 Pro Max",
+    "t": "",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15 Pro",
+    "t": "",
+    "img": "images/n/woven.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15",
+    "t": "",
+    "img": "images/n/woven.jpg",
     "col": []
    }
   ]
@@ -3855,31 +3889,79 @@ const PRODUCTS = [
  {
   "cat": "iphone",
   "sub": "Қап",
-  "name": "AirPods қабы «Қоян»",
-  "img": "images/n/podbunny.jpg",
+  "name": "Гүлді қап",
+  "img": "images/n/floral.jpg",
   "v": [
    {
-    "m": "AirPods 3",
+    "m": "iPhone 17 Pro Max",
     "t": "",
-    "img": "images/n/podbunny.jpg",
+    "img": "images/n/floral.jpg",
     "col": []
    },
    {
-    "m": "AirPods 4",
+    "m": "iPhone 17 Pro",
     "t": "",
-    "img": "images/n/podbunny.jpg",
+    "img": "images/n/floral.jpg",
     "col": []
    },
    {
-    "m": "AirPods Pro",
+    "m": "iPhone 17",
     "t": "",
-    "img": "images/n/podbunny.jpg",
+    "img": "images/n/floral.jpg",
     "col": []
    },
    {
-    "m": "AirPods Pro 2",
+    "m": "iPhone 16 Pro Max",
     "t": "",
-    "img": "images/n/podbunny.jpg",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 16 Pro",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 16",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15 Pro Max",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15 Pro",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 15",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 14 Pro Max",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 14 Pro",
+    "t": "",
+    "img": "images/n/floral.jpg",
+    "col": []
+   },
+   {
+    "m": "iPhone 13 / 14",
+    "t": "",
+    "img": "images/n/floral.jpg",
     "col": []
    }
   ]
@@ -4096,7 +4178,7 @@ const GIFTS = [
   "id": "G-W2",
   "for": "women",
   "name": "Әйелдерге мини-бокс",
-  "img": "images/n/boxw.jpg",
+  "img": "images/b/box-w-1.jpg",
   "price": "14 990 ₸",
   "extra": "+ 3 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4109,8 +4191,8 @@ const GIFTS = [
     "img": "images/p/188.jpg"
    },
    {
-    "name": "Құлаққап қабы",
-    "img": "images/n/podbunny.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/floral.jpg"
    }
   ]
  },
@@ -4118,7 +4200,7 @@ const GIFTS = [
   "id": "G-W3",
   "for": "women",
   "name": "Әйелдерге стандарт бокс",
-  "img": "images/n/boxw.jpg",
+  "img": "images/b/box-w-2.jpg",
   "price": "21 990 ₸",
   "extra": "+ ашықхат",
   "items": [
@@ -4131,16 +4213,16 @@ const GIFTS = [
     "img": "images/p/30.jpg"
    },
    {
-    "name": "Құлаққап қабы",
-    "img": "images/n/podbunny.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/clear.jpg"
    }
   ]
  },
  {
   "id": "G-W1",
   "for": "women",
-  "name": "Әйелдерге бокс",
-  "img": "images/n/boxw.jpg",
+  "name": "Әйелдерге премиум бокс",
+  "img": "images/b/box-w-3.jpg",
   "price": "34 990 ₸",
   "extra": "+ 5 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4157,8 +4239,8 @@ const GIFTS = [
     "img": "images/n/chg.jpg"
    },
    {
-    "name": "Үстел ұстағышы T-ZM4",
-    "img": "images/p/188.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/glitter.jpg"
    }
   ]
  },
@@ -4166,7 +4248,7 @@ const GIFTS = [
   "id": "G-M2",
   "for": "men",
   "name": "Ер адамдарға мини-бокс",
-  "img": "images/n/boxm.jpg",
+  "img": "images/b/box-m-1.jpg",
   "price": "14 990 ₸",
   "extra": "+ 3 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4179,8 +4261,8 @@ const GIFTS = [
     "img": "images/p/180.jpg"
    },
    {
-    "name": "Көлік зарядтағышы T-C21",
-    "img": "images/p/171.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/carbon.jpg"
    }
   ]
  },
@@ -4188,7 +4270,7 @@ const GIFTS = [
   "id": "G-M3",
   "for": "men",
   "name": "Ер адамдарға стандарт бокс",
-  "img": "images/n/boxm.jpg",
+  "img": "images/b/box-m-2.jpg",
   "price": "21 990 ₸",
   "extra": "+ ашықхат",
   "items": [
@@ -4201,16 +4283,16 @@ const GIFTS = [
     "img": "images/p/30.jpg"
    },
    {
-    "name": "Көлік ұстағышы T-Z18",
-    "img": "images/p/180.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/carbon.jpg"
    }
   ]
  },
  {
   "id": "G-M1",
   "for": "men",
-  "name": "Ер адамдарға бокс",
-  "img": "images/n/boxm.jpg",
+  "name": "Ер адамдарға премиум бокс",
+  "img": "images/b/box-m-3.jpg",
   "price": "29 990 ₸",
   "extra": "+ 5 000 ₸ сертификат + ашықхат",
   "items": [
@@ -4227,8 +4309,8 @@ const GIFTS = [
     "img": "images/p/180.jpg"
    },
    {
-    "name": "Көлік зарядтағышы T-C21",
-    "img": "images/p/171.jpg"
+    "name": "Телефон қабы",
+    "img": "images/n/carbon.jpg"
    }
   ]
  }
